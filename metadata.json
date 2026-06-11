@@ -1,0 +1,8 @@
+{
+  "name": "Remix: _ct-TRANS",
+  "description": "Live Metro Bus Transport Dashboard for Coasters Tavern Redwood",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

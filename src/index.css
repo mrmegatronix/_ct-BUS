@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-sans: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Leaflet dark/transparent theme overrides */
+.leaflet-container {
+  background: #000000 !important;
+  font-family: inherit;
+}
+.leaflet-bar {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+}
+.leaflet-bar a {
+  background-color: rgb(9, 9, 11) !important;
+  color: rgb(244, 244, 245) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+.leaflet-bar a:hover {
+  background-color: rgb(24, 24, 27) !important;
+  color: #ffffff !important;
+}
+
+/* Animated fluid flow lines for route connections */
+@keyframes leaflet-flow-dash {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+.animate-route-line {
+  stroke-dasharray: 6, 8;
+  animation: leaflet-flow-dash 0.8s linear infinite;
+}
+.inactive-route-line {
+  stroke-dasharray: 4, 10;
+  opacity: 0.35;
+}
+
